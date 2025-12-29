@@ -9,6 +9,9 @@ public class Test {
         int z=x+y;
         System.out.println(z);
 
+        String s="Pooja Yadav";
+        System.out.println(s);
+
         // y=x+y;
         //System.out.println(y);
     }
