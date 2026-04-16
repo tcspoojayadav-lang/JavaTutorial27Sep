@@ -10,7 +10,7 @@ public class DataType {
         int k=0xb7;//
        System.out.println(k);
 // '+' operator will behave like addition until string is not available,once string is available it gets changed into append operator
-     //   System.out.println("" + '\u092A' + '\u0942'+ '\u091C'+ '\u093E');
+       System.out.println(""+'\u092A' + '\u0942'+ '\u091C'+ '\u093E');
 
 
         int number=54;
